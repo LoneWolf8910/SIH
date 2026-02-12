@@ -13,7 +13,7 @@ body {
       justify-content: center;
       align-items: center;
       background: #e0f2fe;
-      position: relative;
+      position: center;
     }
 
     .left img {
@@ -57,7 +57,7 @@ body {
     }
 
     .btn-create {
-      width: 100%;
+      width: 107%;
       padding: 12px;
       margin-top: 15px;
       background: #facc15;

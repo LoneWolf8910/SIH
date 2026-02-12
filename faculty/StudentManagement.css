@@ -1,0 +1,177 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  margin: 0;
+  background: #f9fafb;
+  display: flex;
+  color: #111827;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #1e3a8a, #2563eb);
+  color: white;
+  height: 100vh;
+  padding: 20px 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 60px;
+  left: 0;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-left: 20px;
+  margin-bottom: 25px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li,
+.menu a {
+  display: block;
+  padding: 12px 20px;
+  cursor: pointer;
+  color: #e0e7ff;
+  font-weight: 500;
+  text-decoration: none;
+  border-left: 4px solid transparent;
+  transition: 0.2s;
+}
+
+.menu li:hover,
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.menu li.active {
+  background: rgba(255, 255, 255, 0.2);
+  border-left: 4px solid #facc15;
+  color: #fff;
+  font-weight: bold;
+}
+
+
+
+/* Main Content */
+.main {
+  flex: 1;
+  margin-left: 240px;
+  /* matches sidebar */
+  margin-top: 60px;
+  /* matches navbar */
+  padding: 25px 35px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.header a {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.header a:hover {
+  background: #1e40af;
+}
+
+/* Search + Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filters input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  width: 260px;
+  font-size: 14px;
+}
+
+.filters input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.filters select {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: #fff;
+  margin-left: 8px;
+}
+
+.filters select:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* Student Records */
+#studentDetails {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.student-detail {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #2563eb;
+  transition: 0.2s;
+}
+
+.student-detail:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.student-detail h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.student-detail p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.4;
+}

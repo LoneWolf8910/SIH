@@ -1,259 +1,166 @@
-/* body {
-    padding: 0;
-    margin: 0;
-    font-family: "Exo 2", sans-serif;
-}
-
-.nav {
-    display: flex;
-    padding: 0;
-    justify-content: center;
-    background-color: rgb(1, 46, 87);
-    color: aliceblue;
-    position: fixed;
-    width: 100vw;
-    border: 2px solid rgb(1, 46, 87);
-    border-bottom-left-radius: 7px;
-    border-bottom-right-radius: 10px;
-}
-
-.navbar {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    list-style: none;
-    gap: 40px;
-}
-
-.navigator {
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    list-style: none;
-    gap: 30px;
-}
-
-
-.govinfo {
-    display: flex;
-    padding: 0;
-    justify-content: start;
-    align-items: center;
-    list-style: none;
-    gap: 10px;
-    margin-right: 130px;
-    font-family: 'Times New Roman', Times, serif;
-}
-
-.navlink a {
-    color: aliceblue;
-    text-decoration: none;
-}
-
-.login {
-    margin-left: 145px;
-    border: 2px solid white;
-    background-color: aliceblue;
-} */
-
 body {
-     font-family: "Exo 2", sans-serif;
-    margin: 0;
-    background: #f8fafc;
-    color: #1e293b;
+  font-family: "Exo 2", sans-serif;
+  margin: 0;
+  background: #f8fafc;
+  color: #1e293b;
 }
 
 ul li {
-    text-decoration: none;
-    list-style: none;
+  text-decoration: none;
+  list-style: none;
 }
 
 /* Navbar */
 header {
-    background: #1e3a8a;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 40px;
+  background: #1e3a8a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
 }
 
 header .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 header nav a {
-    margin: 0 12px;
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
+  margin: 0 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
 }
 
 header nav a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 .btn-login,
 .btn-signup {
-    padding: 6px 14px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
 }
 
 .btn-login {
-    background: white;
-    color: #1e3a8a;
-    margin-right: 10px;
+  background: white;
+  color: #1e3a8a;
+  margin-right: 10px;
 }
 
 .btn-signup {
-    background: #2563eb;
-    color: white;
+  background: #2563eb;
+  color: white;
 }
 
 /* Hero Section */
 .hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 60px 80px;
-    background-image: url(https://wallpapercave.com/wp/wp2678141.jpg);
-    background-position-x: center;
-    background-position-y: -110px;
-    height: 72.7vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 80px;
+  background-image: url("imgs and vids/4th.jpg");
+  background-size: cover;
+  min-height: 85vh;
+}
+
+.hero-text {
+  max-width: 50%;
 }
 
 .hero-text h1 {
-    font-size: 3.0rem;
-    font-weight: bold;
-    margin-bottom: 70px;
-}
-
-.hero-text button {
-    margin-right: 10px;
-    padding: 10px 18px;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: bold;
-    border: none;
-    cursor: pointer;
+  font-size: 3.0rem;
+  font-weight: bold;
+  margin-bottom: 40px;
 }
 
 .btn-register {
-    background: #22c55e;
-    color: white;
-    padding: 13px 29px;
-    border-radius: 11px;
-    font-size: 18px;
-    font-weight: 500;
-    cursor: pointer;
+  background: #22c55e;
+  color: white;
+  padding: 13px 29px;
+  border-radius: 11px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
 }
 
-a{
-    text-decoration: none;
+a {
+  text-decoration: none;
 }
 
 .btn-register:hover {
-    background: #16a34a;
-    cursor: pointer;
+  background: #16a34a;
+  cursor: pointer;
 }
 
 .btn-plain {
-    color: #1e3a8a;
-    font-weight: bolder;
-    background: #f1f5f9;
-    padding: 13px 29px;
-    border-radius: 11px;
-    font-size: 18px;
-    font-weight: 500;
-    cursor: pointer;
+  color: #1e3a8a;
+  font-weight: bolder;
+  background: #f1f5f9;
+  padding: 13px 29px;
+  border-radius: 11px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
 }
 
 .btn-plain:hover {
-    background: #c0c0c0;
+  background: #c0c0c0;
 }
 
-/* Profile Card */
-.profile-card {
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-    width: 350px;
+/* Compact Features (inside hero) */
+.features-compact {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  max-width: 40%;
 }
 
-.profile-card img {
-    width: 102px;
-    border-radius: 23%;
-    margin-bottom: 10px;
+.features-compact h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+  border-bottom: 2px solid #2563eb;
+  display: inline-block;
+  padding-bottom: 5px;
 }
 
-.pic{
-    display: flex;
+.features-compact ul {
+  padding-left: 18px;
 }
 
-.profile-card h2 {
-    font-size: 18px;
-    margin: 0;
+.features-compact li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  color: #334155;
 }
 
-.profile-card small {
-    color: #475569;
+/* Footer */
+footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 30px;
 }
 
-.stats {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
+.footer-links {
+  margin-top: 10px;
 }
 
-.stat-box {
-    text-align: center;
+.footer-links a {
+  margin: 0 12px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
 }
 
-.stat-box h3 {
-    margin: 0;
-    font-size: 20px;
-    color: #1e3a8a;
-}
-
-.stat-box p {
-    margin: 5px 0 0;
-    font-size: 14px;
-    color: #475569;
-}
-
-.profiledemo {
-    display: flex;
-    justify-content: center;
-}
-
-.upload-btn {
-    font-weight: 900;
-    font-size: 14px;
-    /* display: block; */
-    /* margin: 7px auto 0; */
-    padding: 8px 20px;
-    background: #22c55e;
-    color: white;
-    /* border: none; */
-    border-radius: 6px;
-    /* cursor: pointer; */
-}
-
-.upload-btn:hover {
-    background: #16a34a;
-}
-
-.quick-stats {
-    padding: 30px 80px;
-    font-weight: bold;
-    font-size: 20px;
+.footer-links a:hover {
+  text-decoration: underline;
 }
